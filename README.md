@@ -1,6 +1,9 @@
 
 # Demo Asignación de citas usando WhatsApp y APIs FHIR
 
+**Service owners:**
+- [@mquezada](https://github.com/mquezada)
+
 Este servicio proporciona una API para la gestión de citas médicas utilizando el estándar FHIR (Fast Healthcare Interoperability Resources).
 
 https://github.com/user-attachments/assets/e9bb191c-932f-405a-b0f4-0a8a895254fa
